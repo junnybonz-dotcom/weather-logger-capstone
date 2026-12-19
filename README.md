@@ -231,6 +231,24 @@ The pipeline handles:
 - SQLite database errors
 - Invalid weather data
 
+## Running with Docker
+
+### Build the image
+
+```bash
+docker build -t weather-logger .
+```
+
+### Run the application
+
+```bash
+docker run --rm weather-logger
+```
+
+The Docker image contains the Python runtime, application code, and dependencies listed in requirements.txt.
+
+Docker provides a consistent environment for running Weather Logger without requiring a separate Python installation on the host machine.
+
 ## Security and Files Not Included
 
 The SQLite database, generated logs, virtual environments, and credentials should not be committed.
